@@ -1,18 +1,15 @@
-/* ── RESET ── */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* ── BASE ── */
 body {
   font-family: 'DM Sans', sans-serif;
   background-color: #f0f5fb;
   color: #222;
 }
 
-/* ── HEADER ── */
 .header {
   background: linear-gradient(135deg, #0d3b66 0%, #1565c0 60%, #1e88e5 100%);
   text-align: center;
@@ -47,7 +44,6 @@ body {
   font-weight: 300;
 }
 
-/* ── CONTACTS ── */
 .contacts {
   display: flex;
   justify-content: center;
@@ -63,13 +59,11 @@ body {
   color: rgba(255, 255, 255, 0.85);
 }
 
-/* ── ACCENT BAR ── */
 .accent-bar {
   height: 4px;
   background: linear-gradient(90deg, #93c5fd, #1e88e5, #0d3b66);
 }
 
-/* ── BODY ── */
 .body {
   background-color: #f0f5fb;
   padding: 30px 20px 44px;
@@ -83,7 +77,6 @@ body {
   gap: 20px;
 }
 
-/* ── CARDS ── */
 .card {
   background-color: #ffffff;
   border-radius: 12px;
@@ -111,14 +104,12 @@ body {
   line-height: 1.85;
 }
 
-/* ── TWO COLUMN ── */
 .two-col {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 20px;
 }
 
-/* ── PERSONAL DETAILS TABLE ── */
 .details-table {
   width: 100%;
   border-collapse: collapse;
@@ -140,7 +131,6 @@ body {
   color: #4b6070;
 }
 
-/* ── SKILLS ── */
 .skills-list {
   display: flex;
   flex-direction: column;
@@ -159,7 +149,6 @@ body {
   letter-spacing: 0.2px;
 }
 
-/* ── FOOTER ── */
 .footer {
   background-color: #0d3b66;
   text-align: center;
@@ -169,11 +158,6 @@ body {
   letter-spacing: 0.4px;
 }
 
-/* ── RESPONSIVE ── */
-@media (max-width: 560px) {
-  .two-col {
-    grid-template-columns: 1fr;
-  }
 
   .contacts {
     flex-direction: column;
@@ -184,4 +168,4 @@ body {
   .header h1 {
     font-size: 26px;
   }
-}
+
